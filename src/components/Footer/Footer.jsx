@@ -23,7 +23,9 @@ export default function Footer() {
         </a>
       </div>
 
-      <p className="footer__copy">f&b ® 2020</p>
+      <div className="footer_copy">
+      <p className="footer__copy_p">f&b ® 2020</p>
+      </div>
     </footer>
   );
 }

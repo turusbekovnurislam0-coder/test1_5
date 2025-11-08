@@ -3,7 +3,7 @@ import searchIcon from '../../images/search.png';
 
 export default function Header() {
   return (
-    <header className="header">
+    <header className="header ">
       <div className="header-inner">
         <div className="logo">F & B</div>
         <nav className="nav">

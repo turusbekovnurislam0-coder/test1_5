@@ -1,4 +1,4 @@
-/* Все стили и цвета как в версии для десктопа */
+
 
 :root {
   --bg: #0b1c17;
@@ -23,7 +23,7 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.03);
 }
 .header-inner {
-  width: 1100px;
+  width: 1600px;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -35,16 +35,28 @@ body {
   font-size: 20px;
   letter-spacing: 2px;
 }
-.nav { display: flex; gap: 28px; }
+.nav {
+   display: flex;
+    gap: 70px; 
+  }
 .nav-link {
   color: var(--muted);
   text-decoration: none;
   font-size: 15px;
 }
-.header-right { display: flex; gap: 10px; align-items: center; }
-.icon-btn { background: transparent; border: none; color: var(--muted); cursor: default; font-size: 18px; }
+.header-right { 
+  display: flex; 
+  gap: 30px; 
+  align-items: center;  
+}
+.icon-btn { 
+  background: transparent; 
+  border: none;
+  color: var(--muted); 
+  cursor: default; font-size: 18px;
+}
 
-/* BANNER */
+
 .banner {
   background-image: linear-gradient(rgba(5,10,8,0.7), rgba(5,10,8,0.7));
   background-size: cover;
@@ -70,7 +82,6 @@ body {
   font-weight: 600;
 }
 
-/* FLOWERS */
 .flowers { background: var(--bg); padding: 36px 0; }
 .section-inner { width: 1100px; margin: 0 auto; }
 .section-title { color: var(--muted); font-size: 18px; margin-bottom: 14px; }
@@ -109,7 +120,6 @@ body {
   cursor: default;
 }
 
-/* NEW FLOWER */
 .newflower { padding: 40px 0; background: linear-gradient(180deg, rgba(0,0,0,0.12), transparent); }
 .newflower-inner { display: flex; gap: 18px; align-items: flex-start; }
 .new-title { font-size: 22px; margin-bottom: 14px; color: var(--muted); font-style: italic; }
@@ -136,7 +146,6 @@ body {
   margin-top: 12px;
 }
 
-/* FEEDBACK */
 .feedback { padding: 56px 0; background: linear-gradient(180deg, rgba(0,0,0,0.06), transparent); }
 .feedback-title { font-size: 24px; margin-bottom: 8px; }
 .feedback-desc { max-width: 900px; color: rgba(255,255,255,0.85); margin-bottom: 18px; }
@@ -149,6 +158,6 @@ body {
   color: #fff;
 }
 
-/* FOOTER */
-.footer { background: var(--panel); padding: 18px 0; margin-top: 18px; }
+
+.footer { padding: 18px 0; margin-top: 18px; }
 .footer-inner { width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; color: rgba(255,255,255,0.6); }

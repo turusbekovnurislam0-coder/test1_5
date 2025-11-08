@@ -6,12 +6,12 @@
   background-repeat: no-repeat;
   display: flex;
   align-items: center;
-  justify-content: flex-start; /* Выравнивание текста по левому краю */
+  justify-content: flex-start; 
   color: #fff;
   overflow: hidden;
 }
 
-/* Затемнение фона */
+
 .banner::after {
   content: "";
   position: absolute;
@@ -22,10 +22,10 @@
   background-color: rgba(0, 0, 0, 0.5);
 }
 
-/* Контент теперь слева */
+
 .banner-content {
   position: relative;
-  text-align: left; /* текст выровнен влево */
+  text-align: left; 
   max-width: 800px;
   padding-left: 8%;
   z-index: 2;
@@ -44,19 +44,15 @@
   color: #e0e0e0;
 }
 
-.banner-content button {
-  background-color: #b6ff00;
+.banner-content .h1 {
   border: none;
-  color: #000;
-  font-size: 1rem;
+  font-size: 28px;
   font-weight: 600;
-  padding: 12px 30px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: all 0.3s ease;
+  color: #BAE249;
 }
 
-.banner-content button:hover {
-  background-color: #d0ff4b;
-  transform: scale(1.05);
+.arrow {
+  color: #BAE249;
+  padding-top: 10px;
+  font-size: 34px;
 }

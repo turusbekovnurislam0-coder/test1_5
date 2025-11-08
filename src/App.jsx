@@ -7,14 +7,14 @@ import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
-    <>
+    <div className="container">
       <Header />
       <Banner />
       <Flowers />
       <NewFlower />
       <FeadBack />
       <Footer />
-    </>
+    </div>
   );
 }
 

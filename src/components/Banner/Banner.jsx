@@ -1,6 +1,6 @@
 import "./banner.css";
 import banner from "../../images/banner.png";
-
+import { GoArrowRight } from "react-icons/go";
 export default function Banner() {
   return (
     <section
@@ -14,7 +14,7 @@ export default function Banner() {
           которые представляют собой яркий пример яркого политического и
           социального эффекта.
         </p>
-        <button>Исследовать</button>
+        <h1 className="h1">Исследовать <GoArrowRight className="arrow" /></h1>
       </div>
     </section>
   );

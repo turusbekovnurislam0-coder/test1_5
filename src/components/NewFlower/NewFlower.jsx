@@ -1,6 +1,4 @@
-// src/components/NewFlower/NewFlower.jsx
-import React from "react";
-import "./NewFlower.css";
+import "./newFlower.css";
 import newFlowerImg from "../../images/all.png";
 
 export default function NewFlower() {

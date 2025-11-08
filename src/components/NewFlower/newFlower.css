@@ -41,19 +41,19 @@
   background-color: #b4d334;
   color: #0e1c18;
   width: 30%;
-  padding: 40px;
+  padding: 40px 10px;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
 .new-flower-info h3 {
-  font-size: 18px;
+  font-size: 34px;
   margin-bottom: 15px;
 }
 
 .new-flower-info p {
-  font-size: 14px;
+  font-size: 24px;
   line-height: 1.6;
   margin-bottom: 15px;
 }
@@ -64,7 +64,7 @@
   border: none;
   border-bottom: 2px solid #0e1c18;
   font-weight: bold;
-  font-size: 14px;
+  font-size: 20px;
   cursor: pointer;
 }
 

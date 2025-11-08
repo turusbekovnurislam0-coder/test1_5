@@ -1,4 +1,4 @@
-import "./Flowers.css";
+import "./flowers.css";
 import plant from "../../images/plant.png";
 import flower from "../../images/flower.png";
 import leaf from "../../images/leaf.png";
