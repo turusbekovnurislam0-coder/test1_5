@@ -9,7 +9,6 @@ import and from "../../images/1and3.png";
 export default function Flowers() {
   return (
     <section className="flowers">
-      <h2 className="flowers-title">Коллекция растений</h2>
       <div className="flowers-grid">
         <div className="flower-card">
           <img src={plant} alt="plant" className="flower-img" />

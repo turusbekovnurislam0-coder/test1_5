@@ -24,7 +24,7 @@
 
 .new-flower-image-block {
   background-color: #07110f;
-  width: 65%;
+  width: 110%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -40,8 +40,8 @@
 .new-flower-info {
   background-color: #b4d334;
   color: #0e1c18;
-  width: 30%;
-  padding: 40px 10px;
+  width: 35%;
+  padding: 30px 20px;
   display: flex;
   flex-direction: column;
   justify-content: center;

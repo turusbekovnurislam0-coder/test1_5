@@ -12,10 +12,10 @@ export default function Header() {
           <a href="#" className="nav-link">О лаборатории</a>
           <a href="#" className="nav-link">Контакты</a>
         </nav>
-        <div className="header-right">
           <img className="icon-btn" src={loginIcon} alt="Login" />
-          <br />
           <img className="icon-btn" src={searchIcon} alt="Search" />
+        <div className="header-right">
+          <br />
         </div>
       </div>
     </header>
